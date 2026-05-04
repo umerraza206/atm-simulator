@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <button onclick="logout()">Logout</button>
+    </header>
+    <main id="atm-options" class="d-none">
+        <a href="./withdraw-balance.html">
+            <button>Money Withdraw</button>
+        </a>
+
+        <a href="./deposit-balance.html">
+            <button>Money Deposit</button>
+        </a>
+        <a href="./check-balance.html">
+            <button id="atm-balance" onclick="checkBalance()" >Check Balance</button>
+        </a>
+    </main>
+    <script src="./atm-option.js"></script>
+</body>
+</html>
